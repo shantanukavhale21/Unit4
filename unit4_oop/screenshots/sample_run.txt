@@ -1,0 +1,289 @@
+Loaded 0 student(s).
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Roll: Name: Department: Level (UG/PG): Added [UG] 1 - Asha Rao (CSE)
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Roll: Name: Department: Level (UG/PG): Added [PG] 2 - Bo Lin (ECE)
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Roll: Name: Department: Level (UG/PG): Added [UG] 3 - Chitra Nair (CSE)
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Roll: Name: Department: Level (UG/PG): Error: Roll number 1 already exists
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Roll:   Maths (blank=skip):   Physics (blank=skip):   Chemistry (blank=skip):   English (blank=skip):   Computer Science (blank=skip): Marks saved in memory. Average: 86.6
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Roll:   Maths (blank=skip):   Physics (blank=skip):   Chemistry (blank=skip):   English (blank=skip):   Computer Science (blank=skip): Marks saved in memory. Average: 59.2
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Roll:   Maths (blank=skip):   Physics (blank=skip):   Chemistry (blank=skip):   English (blank=skip):   Computer Science (blank=skip): Marks saved in memory. Average: 93.0
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Roll:   Maths (blank=skip): Error: Marks for Maths must be 0-100, got '150'
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Invalid choice, enter a number from the menu.
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Invalid choice, enter a number from the menu.
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Invalid choice, enter a number from the menu.
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Invalid choice, enter a number from the menu.
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Roll:   Maths (blank=skip): Error: No student with roll number '77'
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Invalid choice, enter a number from the menu.
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Invalid choice, enter a number from the menu.
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Invalid choice, enter a number from the menu.
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Invalid choice, enter a number from the menu.
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Roll: Present? (y/n): Attendance recorded.
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Roll: Present? (y/n): Attendance recorded.
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Roll: Present? (y/n): Attendance recorded.
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Roll: Present? (y/n): Attendance recorded.
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Roll: Present? (y/n): Attendance recorded.
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Roll number or name: [UG] 3 - Chitra Nair (CSE)
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Roll: ==============================================
+REPORT CARD - Asha Rao
+[UG] 1 - Asha Rao (CSE)
+----------------------------------------------
+1. Maths                   90.0
+2. Physics                 85.0
+3. Chemistry               78.0
+4. English                 92.0
+5. Computer Science        88.0
+----------------------------------------------
+Average    : 86.60
+Grade      : A
+Highest    : English (92.0)
+Lowest     : Chemistry (78.0)
+Attendance : 66.67% (2/3)
+Result     : PASS (pass mark 40)
+==============================================
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: ==========================================================
+CLASS REPORT
+==========================================================
+Rank  Roll    Name                    Avg  Grade    Att%
+1     3       Chitra Nair           93.00     A+  100.00
+2     1       Asha Rao              86.60      A   66.67
+3     2       Bo Lin                59.20      D  100.00
+Class average: 79.60
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: ATTENDANCE REPORT
+----------------------------------------
+1       Asha Rao             66.67%  << below 75%
+2       Bo Lin              100.00%
+3       Chitra Nair         100.00%
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Invalid choice, enter a number from the menu.
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Saved.
+
+===== Student Academic Management System (OOP) =====
+ 1 Add student          6 Record attendance
+ 2 Search student       7 Student report card
+ 3 Update student       8 Class report
+ 4 Delete student       9 Attendance report
+ 5 Enter marks          10 Save    0 Save & exit
+
+Choice: Saved. Goodbye!
